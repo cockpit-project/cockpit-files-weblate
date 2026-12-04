@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-03 01:03+0000\n"
-"PO-Revision-Date: 2026-06-21 14:10+0000\n"
+"PO-Revision-Date: 2026-12-04 20:18+0000\n"
 "Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
 "Language-Team: Romanian <https://translate.fedoraproject.org/projects/"
 "cockpit/cockpit-files/ro/>\n"
@@ -25,7 +25,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
 "20)) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.6.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src/index.html:8
 msgid "Cockpit Files"
@@ -223,7 +223,7 @@ msgstr "Anulează"
 
 #: src/upload-button.tsx:278
 msgid "Failed"
-msgstr "Nu a funcționat"
+msgstr "Eșuare"
 
 #: src/upload-button.tsx:322 src/upload-button.tsx:352
 msgid "Upload error"
