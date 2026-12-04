@@ -16,8 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-03 01:03+0000\n"
 "PO-Revision-Date: 2026-12-04 20:18+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
-"memory@weblate.org>\n"
+"Last-Translator: 김인수 <simmon@nplob.com>\n"
 "Language-Team: Korean <https://translate.fedoraproject.org/projects/cockpit/"
 "cockpit-files/ko/>\n"
 "Language: ko\n"
@@ -221,7 +220,7 @@ msgstr "취소"
 
 #: src/upload-button.tsx:278
 msgid "Failed"
-msgstr "실패"
+msgstr "실패함"
 
 #: src/upload-button.tsx:322 src/upload-button.tsx:352
 msgid "Upload error"
