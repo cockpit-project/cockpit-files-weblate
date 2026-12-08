@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 03:33+0000\n"
+"POT-Creation-Date: 2026-12-07 12:04+0000\n"
 "PO-Revision-Date: 2026-12-03 15:52+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/cockpit/"
@@ -207,8 +207,8 @@ msgid "Keep original"
 msgstr "Paturēt sākotnējo"
 
 #: src/upload-button.tsx:146 src/dialogs/delete.tsx:97
-#: src/dialogs/permissions.tsx:424 src/dialogs/symlink.tsx:233
-#: src/dialogs/rename.tsx:87 src/dialogs/mkdir.tsx:137
+#: src/dialogs/permissions.tsx:424 src/dialogs/symlink.tsx:234
+#: src/dialogs/rename.tsx:87 src/dialogs/mkdir.tsx:138
 #: src/dialogs/copyPasteOwnership.tsx:170 src/dialogs/editor.tsx:270
 #: src/dialogs/editor.tsx:336 src/dialogs/create-file.tsx:211
 msgid "Cancel"
@@ -359,11 +359,11 @@ msgstr "„$0” eksistē, ielīmējot netiek pārrakstīts."
 msgid "Paste"
 msgstr "Ielīmēt"
 
-#: src/menu.tsx:107 src/dialogs/mkdir.tsx:80
+#: src/menu.tsx:107 src/dialogs/mkdir.tsx:81
 msgid "Create directory"
 msgstr "Izveidot mapi"
 
-#: src/menu.tsx:112 src/dialogs/create-file.tsx:151
+#: src/menu.tsx:112 src/dialogs/create-file.tsx:152
 msgid "Create file"
 msgstr "Izveidot datni"
 
@@ -395,7 +395,7 @@ msgstr "Dzēst"
 msgid "Download"
 msgstr "Lejupielādēt"
 
-#: src/menu.tsx:198 src/dialogs/symlink.tsx:231
+#: src/menu.tsx:198 src/dialogs/symlink.tsx:232
 msgid "Create link"
 msgstr "Izveidot saiti"
 
@@ -555,23 +555,23 @@ msgstr "saite uz $0"
 msgid "Create link to $0"
 msgstr "Izveidot saiti uz $0"
 
-#: src/dialogs/symlink.tsx:157
+#: src/dialogs/symlink.tsx:158
 msgid "Target"
 msgstr "Mērķis"
 
-#: src/dialogs/symlink.tsx:164
+#: src/dialogs/symlink.tsx:165
 msgid "Symlink name"
 msgstr "Simboliskās saites nosaukums"
 
-#: src/dialogs/symlink.tsx:180
+#: src/dialogs/symlink.tsx:181
 msgid "Type"
 msgstr "Tips"
 
-#: src/dialogs/symlink.tsx:184
+#: src/dialogs/symlink.tsx:185
 msgid "Absolute vs. Relative"
 msgstr "Absolūtā vai relatīvā"
 
-#: src/dialogs/symlink.tsx:188
+#: src/dialogs/symlink.tsx:189
 msgid ""
 "Absolute symlinks are ideal when referring to files or directories that "
 "won't move, such as system files."
@@ -579,7 +579,7 @@ msgstr ""
 "Absolūtās simboliskās saites ir ideālas, ja tās norāda uz datnēm vai mapēm, "
 "kas netiks pārvietotas, piemēram, sistēmas datnēm."
 
-#: src/dialogs/symlink.tsx:191
+#: src/dialogs/symlink.tsx:192
 msgid ""
 "Relative symlinks are useful when both a symlink and target might move at "
 "the same time, such as when renaming or moving a parent directory."
@@ -587,11 +587,11 @@ msgstr ""
 "Relatīvās simboliskās saites noder, ja gan simboliskā saite, gan mērķis var "
 "tikt pārvietoti vienlaikus, piemēram, pārdēvējot vai pārvietojot vecākmapi."
 
-#: src/dialogs/symlink.tsx:202
+#: src/dialogs/symlink.tsx:203
 msgid "Absolute"
 msgstr "Absolūtā"
 
-#: src/dialogs/symlink.tsx:209
+#: src/dialogs/symlink.tsx:210
 msgid "Relative"
 msgstr "Relatīvā"
 
@@ -608,7 +608,7 @@ msgstr "Jaunais datnes nosaukums"
 msgid "New name"
 msgstr "Jaunais nosaukums"
 
-#: src/dialogs/rename.tsx:101
+#: src/dialogs/rename.tsx:102
 msgid "Rename $0?"
 msgstr "Pārdēvēt $0?"
 
@@ -624,15 +624,15 @@ msgstr "Mapes nosaukums ir pārāk garš"
 msgid "Directory name cannot include a /"
 msgstr "Mapes nosaukumā nedrīkst būt /"
 
-#: src/dialogs/mkdir.tsx:96
+#: src/dialogs/mkdir.tsx:97
 msgid "Directory name"
 msgstr "Mapes nosaukums"
 
-#: src/dialogs/mkdir.tsx:110
+#: src/dialogs/mkdir.tsx:111
 msgid "Directory owner"
 msgstr "Mapes īpašnieks"
 
-#: src/dialogs/mkdir.tsx:135 src/dialogs/create-file.tsx:208
+#: src/dialogs/mkdir.tsx:136 src/dialogs/create-file.tsx:208
 msgid "Create"
 msgstr "Izveidot"
 
@@ -782,7 +782,7 @@ msgstr ""
 msgid "Discard"
 msgstr "Atmest"
 
-#: src/dialogs/create-file.tsx:163
+#: src/dialogs/create-file.tsx:164
 msgid "File name"
 msgstr "Datnes nosaukums"
 
