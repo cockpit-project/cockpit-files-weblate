@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-07 12:04+0000\n"
-"PO-Revision-Date: 2026-09-12 19:17+0000\n"
+"PO-Revision-Date: 2026-12-10 21:06+0000\n"
 "Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
 "memory@weblate.org>\n"
 "Language-Team: Czech <https://translate.fedoraproject.org/projects/cockpit/"
@@ -25,7 +25,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.9.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src/index.html:8
 msgid "Cockpit Files"
@@ -222,7 +222,7 @@ msgstr "Storno"
 
 #: src/upload-button.tsx:278
 msgid "Failed"
-msgstr "Nezdařilo se"
+msgstr "Nepodařilo se"
 
 #: src/upload-button.tsx:322 src/upload-button.tsx:352
 msgid "Upload error"
