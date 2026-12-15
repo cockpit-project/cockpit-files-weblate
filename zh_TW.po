@@ -16,7 +16,8 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-14 17:58+0000\n"
 "PO-Revision-Date: 2026-12-15 17:01+0000\n"
-"Last-Translator: hsu zangmen <chzang55@gmail.com>\n"
+"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
+"memory@weblate.org>\n"
 "Language-Team: Chinese (Traditional) <https://translate.fedoraproject.org/"
 "projects/cockpit/cockpit-files/zh_TW/>\n"
 "Language: zh_TW\n"
@@ -702,10 +703,8 @@ msgid "Select all"
 msgstr "全選"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:131
-#, fuzzy
-#| msgid "Remove current directory"
 msgid "Save current file"
-msgstr "移除目前的目錄"
+msgstr "儲存目前的檔案"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:135
 msgid "Close editor"
