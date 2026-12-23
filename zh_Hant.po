@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-14 17:58+0000\n"
-"PO-Revision-Date: 2026-12-08 05:18+0000\n"
+"PO-Revision-Date: 2026-12-24 10:18+0000\n"
 "Last-Translator: hsu zangmen <chzang55@gmail.com>\n"
 "Language-Team: Chinese (Traditional Han script) <https://"
 "translate.fedoraproject.org/projects/cockpit/cockpit-files/zh_Hant/>\n"
@@ -24,7 +24,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.12.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: src/index.html:8
 msgid "Cockpit Files"
@@ -32,15 +32,15 @@ msgstr "Cockpit 檔案"
 
 #: src/files-card-body.tsx:550
 msgid "No matching results"
-msgstr ""
+msgstr "沒有找到相符的結果"
 
 #: src/files-card-body.tsx:551
 msgid "Clear filter"
-msgstr ""
+msgstr "清除篩選器"
 
 #: src/files-card-body.tsx:558
 msgid "Directory is empty"
-msgstr ""
+msgstr "ssh伺服器是空的"
 
 #: src/files-card-body.tsx:563
 msgid "$0 item is hidden"
@@ -76,16 +76,16 @@ msgstr "權限"
 
 #: src/files-card-body.tsx:622
 msgid "Folder"
-msgstr ""
+msgstr "折疊"
 
 #: src/files-card-body.tsx:624
 msgid "File"
-msgstr ""
+msgstr "檔案"
 
 #: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
 #: src/files-footer-detail.tsx:152 src/dialogs/permissions.tsx:334
 msgid "Group"
-msgstr ""
+msgstr "群組"
 
 #: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
 msgid "Others"
@@ -169,7 +169,7 @@ msgstr ""
 
 #: src/files-footer-detail.tsx:144
 msgid "User"
-msgstr ""
+msgstr "使用者"
 
 #: src/upload-button.tsx:56
 msgid "$0 files"
@@ -203,7 +203,7 @@ msgstr "將此動作套用至所有發生衝突的檔案"
 
 #: src/upload-button.tsx:143
 msgid "Replace"
-msgstr "替換"
+msgstr "取代"
 
 #: src/upload-button.tsx:145
 msgid "Keep original"
@@ -264,11 +264,11 @@ msgstr ""
 
 #: src/upload-button.tsx:513
 msgid "Upload"
-msgstr ""
+msgstr "上傳"
 
 #: src/common.ts:49
 msgid "None"
-msgstr ""
+msgstr "無"
 
 #: src/common.ts:50
 msgid "Execute-only"
@@ -284,7 +284,7 @@ msgstr ""
 
 #: src/common.ts:53 src/dialogs/permissions.tsx:230 src/dialogs/editor.tsx:189
 msgid "Read-only"
-msgstr ""
+msgstr "唯讀"
 
 #: src/common.ts:54
 msgid "Read and execute"
@@ -300,7 +300,7 @@ msgstr ""
 
 #: src/common.ts:60
 msgid "Block device"
-msgstr ""
+msgstr "區塊裝置"
 
 #: src/common.ts:61
 msgid "Character device"
@@ -308,7 +308,7 @@ msgstr ""
 
 #: src/common.ts:62
 msgid "Directory"
-msgstr ""
+msgstr "目錄"
 
 #: src/common.ts:63
 msgid "Named pipe"
@@ -360,7 +360,7 @@ msgstr ""
 
 #: src/menu.tsx:100 src/dialogs/copyPasteOwnership.tsx:168
 msgid "Paste"
-msgstr ""
+msgstr "貼上"
 
 #: src/menu.tsx:107 src/dialogs/mkdir.tsx:81
 msgid "Create directory"
@@ -384,19 +384,19 @@ msgstr ""
 
 #: src/menu.tsx:152 src/menu.tsx:206
 msgid "Copy"
-msgstr ""
+msgstr "複製"
 
 #: src/menu.tsx:163 src/dialogs/rename.tsx:78
 msgid "Rename"
-msgstr ""
+msgstr "重新命名"
 
 #: src/menu.tsx:169 src/menu.tsx:211 src/dialogs/delete.tsx:95
 msgid "Delete"
-msgstr ""
+msgstr "刪除"
 
 #: src/menu.tsx:179
 msgid "Download"
-msgstr ""
+msgstr "下載"
 
 #: src/menu.tsx:198 src/dialogs/symlink.tsx:228
 msgid "Create link"
@@ -412,7 +412,7 @@ msgstr ""
 
 #: src/files-breadcrumbs.tsx:46
 msgid "Home"
-msgstr "主頁"
+msgstr "家"
 
 #: src/files-breadcrumbs.tsx:94
 msgid "Unable to create bookmark directory"
@@ -520,7 +520,7 @@ msgstr ""
 
 #: src/dialogs/permissions.tsx:351
 msgid "Access"
-msgstr ""
+msgstr "存取"
 
 #: src/dialogs/permissions.tsx:353
 msgid "Owner access"
@@ -544,7 +544,7 @@ msgstr ""
 
 #: src/dialogs/permissions.tsx:415
 msgid "Change"
-msgstr ""
+msgstr "變更"
 
 #: src/dialogs/permissions.tsx:422
 msgid "Change permissions for enclosed files"
@@ -560,7 +560,7 @@ msgstr ""
 
 #: src/dialogs/symlink.tsx:158
 msgid "Target"
-msgstr ""
+msgstr "目標"
 
 #: src/dialogs/symlink.tsx:161
 msgid "Symlink name"
@@ -568,7 +568,7 @@ msgstr ""
 
 #: src/dialogs/symlink.tsx:177
 msgid "Type"
-msgstr ""
+msgstr "類型"
 
 #: src/dialogs/symlink.tsx:181
 msgid "Absolute vs. Relative"
@@ -597,7 +597,7 @@ msgstr ""
 #: src/dialogs/rename.tsx:85 src/dialogs/editor.tsx:250
 #: src/dialogs/editor.tsx:307
 msgid "Overwrite"
-msgstr ""
+msgstr "覆寫"
 
 #: src/dialogs/rename.tsx:91
 msgid "New filename"
@@ -605,7 +605,7 @@ msgstr ""
 
 #: src/dialogs/rename.tsx:91
 msgid "New name"
-msgstr ""
+msgstr "新的名稱"
 
 #: src/dialogs/rename.tsx:102
 msgid "Rename $0?"
@@ -633,7 +633,7 @@ msgstr ""
 
 #: src/dialogs/mkdir.tsx:136 src/dialogs/create-file.tsx:208
 msgid "Create"
-msgstr ""
+msgstr "建立"
 
 #: src/dialogs/copyPasteOwnership.tsx:110
 msgid "(original owner)"
@@ -696,7 +696,7 @@ msgstr ""
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:120
 msgid "Select all"
-msgstr ""
+msgstr "全選"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:131
 msgid "Save current file"
@@ -745,15 +745,15 @@ msgstr ""
 
 #: src/dialogs/editor.tsx:227
 msgid "Reload"
-msgstr ""
+msgstr "重新載入"
 
 #: src/dialogs/editor.tsx:230
 msgid "Ignore"
-msgstr ""
+msgstr "忽略"
 
 #: src/dialogs/editor.tsx:264 src/dialogs/editor.tsx:321
 msgid "Save"
-msgstr ""
+msgstr "儲存"
 
 #: src/dialogs/editor.tsx:281
 msgid "Save changes?"
@@ -785,7 +785,7 @@ msgstr ""
 
 #: src/dialogs/create-file.tsx:230
 msgid "Permission denied"
-msgstr ""
+msgstr "使用權限被拒"
 
 #: src/manifest.json:0
 msgid "File browser"
@@ -801,11 +801,11 @@ msgstr ""
 
 #: src/manifest.json:0
 msgid "filesystem"
-msgstr ""
+msgstr "檔案系統"
 
 #: org.cockpit_project.files.metainfo.xml:5
 msgid "Files"
-msgstr ""
+msgstr "檔案"
 
 #: org.cockpit_project.files.metainfo.xml:6
 msgid "Manage your files"
@@ -820,4 +820,4 @@ msgstr ""
 
 #: org.cockpit_project.files.metainfo.xml:21
 msgid "Cockpit Project"
-msgstr ""
+msgstr "Cockpit 專案"
