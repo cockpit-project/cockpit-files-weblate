@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 17:58+0000\n"
+"POT-Creation-Date: 2026-12-24 09:19+0000\n"
 "PO-Revision-Date: 2026-10-06 14:18+0000\n"
 "Last-Translator: Andi Chandler <andi@gowling.com>\n"
 "Language-Team: English (United Kingdom) <https://translate.fedoraproject.org/"
@@ -30,146 +30,13 @@ msgstr ""
 msgid "Cockpit Files"
 msgstr "Cockpit Files"
 
-#: src/files-card-body.tsx:550
-msgid "No matching results"
-msgstr ""
+#: src/files-folder-view.tsx:156
+msgid "Drop files to upload"
+msgstr "Drop files to upload"
 
-#: src/files-card-body.tsx:551
-msgid "Clear filter"
-msgstr "Clear filter"
-
-#: src/files-card-body.tsx:558
-msgid "Directory is empty"
-msgstr "Directory is empty"
-
-#: src/files-card-body.tsx:563
-msgid "$0 item is hidden"
-msgid_plural "$0 items are hidden"
-msgstr[0] "$0 item is hidden"
-msgstr[1] "$0 items are hidden"
-
-#: src/files-card-body.tsx:566 src/header.tsx:271
-msgid "Show hidden items"
-msgstr ""
-
-#: src/files-card-body.tsx:578 src/header.tsx:53
-msgid "Name"
-msgstr "Name"
-
-#: src/files-card-body.tsx:579 src/files-card-body.tsx:696 src/header.tsx:64
-msgid "Size"
-msgstr "Size"
-
-#: src/files-card-body.tsx:583 src/files-card-body.tsx:703 src/header.tsx:75
-msgid "Modified"
-msgstr "Modified"
-
-#: src/files-card-body.tsx:588 src/files-card-body.tsx:635
-#: src/files-card-body.tsx:711 src/header.tsx:86 src/files-footer-detail.tsx:80
-#: src/dialogs/permissions.tsx:319 src/dialogs/create-file.tsx:185
-msgid "Owner"
-msgstr "Owner"
-
-#: src/files-card-body.tsx:593 src/files-card-body.tsx:718 src/header.tsx:97
-msgid "Permissions"
-msgstr ""
-
-#: src/files-card-body.tsx:622
-msgid "Folder"
-msgstr ""
-
-#: src/files-card-body.tsx:624
-msgid "File"
-msgstr "File"
-
-#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
-#: src/files-footer-detail.tsx:152 src/dialogs/permissions.tsx:334
-msgid "Group"
-msgstr ""
-
-#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
-msgid "Others"
-msgstr ""
-
-#: src/header.tsx:56
-msgid "A-Z"
-msgstr "A-Z"
-
-#: src/header.tsx:60
-msgid "Z-A"
-msgstr "Z-A"
-
-#: src/header.tsx:67
-msgid "Largest size"
-msgstr "Largest size"
-
-#: src/header.tsx:71
-msgid "Smallest size"
-msgstr "Smallest size"
-
-#: src/header.tsx:78
-msgid "First modified"
-msgstr "First modified"
-
-#: src/header.tsx:82
-msgid "Last modified"
-msgstr "Last modified"
-
-#: src/header.tsx:89
-msgid "Owner ascending"
-msgstr "Owner ascending"
-
-#: src/header.tsx:93
-msgid "Owner descending"
-msgstr ""
-
-#: src/header.tsx:100
-msgid "Most permissive"
-msgstr ""
-
-#: src/header.tsx:104
-msgid "Least permissive"
-msgstr ""
-
-#: src/header.tsx:152
-msgid "Show keyboard shortcuts"
-msgstr ""
-
-#: src/header.tsx:177
-msgid "Filter directory"
-msgstr ""
-
-#: src/header.tsx:240
-msgid "Display as a list"
-msgstr "Display as a list"
-
-#: src/header.tsx:241
-msgid "Display as a grid"
-msgstr "Display as a grid"
-
-#: src/header.tsx:258
-msgid "Sort"
-msgstr ""
-
-#: src/header.tsx:271
-msgid "Hide hidden items"
-msgstr ""
-
-#: src/files-footer-detail.tsx:36
-msgid "$0 files selected"
-msgstr "$0 files selected"
-
-#: src/files-footer-detail.tsx:64
-msgid "Directory contains $0 directories, $1 files"
-msgstr "Directory contains $0 directories, $1 files"
-
-#: src/files-footer-detail.tsx:65
-msgid "Directory contains $0 directories, $1 files, $2 hidden"
-msgstr "Directory contains $0 directories, $1 files, $2 hidden"
-
-#: src/files-footer-detail.tsx:144
-msgid "User"
-msgstr ""
+#: src/files-folder-view.tsx:164
+msgid "Cannot drop files, another upload is already in progress"
+msgstr "Cannot drop files, another upload is already in progress"
 
 #: src/upload-button.tsx:56
 msgid "$0 files"
@@ -211,11 +78,11 @@ msgstr ""
 msgid "Keep original"
 msgstr ""
 
-#: src/upload-button.tsx:146 src/dialogs/delete.tsx:97
-#: src/dialogs/permissions.tsx:424 src/dialogs/symlink.tsx:230
-#: src/dialogs/rename.tsx:87 src/dialogs/mkdir.tsx:138
-#: src/dialogs/copyPasteOwnership.tsx:170 src/dialogs/editor.tsx:270
-#: src/dialogs/editor.tsx:336 src/dialogs/create-file.tsx:211
+#: src/upload-button.tsx:146 src/dialogs/symlink.tsx:230
+#: src/dialogs/copyPasteOwnership.tsx:170 src/dialogs/permissions.tsx:424
+#: src/dialogs/delete.tsx:97 src/dialogs/rename.tsx:87
+#: src/dialogs/create-file.tsx:211 src/dialogs/mkdir.tsx:138
+#: src/dialogs/editor.tsx:270 src/dialogs/editor.tsx:336
 msgid "Cancel"
 msgstr "Cancel"
 
@@ -268,289 +135,17 @@ msgstr ""
 msgid "Upload"
 msgstr ""
 
-#: src/common.ts:49
-msgid "None"
-msgstr ""
-
-#: src/common.ts:50
-msgid "Execute-only"
-msgstr "Execute-only"
-
-#: src/common.ts:51 src/dialogs/permissions.tsx:245
-msgid "Write-only"
-msgstr ""
-
-#: src/common.ts:52
-msgid "Write and execute"
-msgstr ""
-
-#: src/common.ts:53 src/dialogs/permissions.tsx:230 src/dialogs/editor.tsx:189
-msgid "Read-only"
-msgstr ""
-
-#: src/common.ts:54
-msgid "Read and execute"
-msgstr ""
-
-#: src/common.ts:55 src/dialogs/permissions.tsx:225
-msgid "Read and write"
-msgstr ""
-
-#: src/common.ts:56
-msgid "Read, write, and execute"
-msgstr ""
-
-#: src/common.ts:60
-msgid "Block device"
-msgstr "Block device"
-
-#: src/common.ts:61
-msgid "Character device"
-msgstr "Character device"
-
-#: src/common.ts:62
-msgid "Directory"
-msgstr "Directory"
-
-#: src/common.ts:63
-msgid "Named pipe"
-msgstr ""
-
-#: src/common.ts:64
-msgid "Symbolic link"
-msgstr ""
-
-#: src/common.ts:65
-msgid "Regular file"
-msgstr ""
-
-#: src/common.ts:66
-msgid "Socket"
-msgstr ""
-
-#: src/common.ts:104 src/dialogs/symlink.tsx:36
+#: src/dialogs/symlink.tsx:36 src/common.ts:104
 msgid "Name cannot be empty"
 msgstr ""
 
-#: src/common.ts:106
-msgid "Name too long"
-msgstr ""
-
-#: src/common.ts:108
-msgid "Name cannot include a /"
-msgstr ""
-
-#: src/common.ts:110
-msgid "Filename is the same as original name"
-msgstr ""
-
-#: src/common.ts:113 src/dialogs/symlink.tsx:39
+#: src/dialogs/symlink.tsx:39 src/common.ts:113
 msgid "Directory with the same name exists"
 msgstr "Directory with the same name exists"
 
-#: src/common.ts:115 src/dialogs/symlink.tsx:41
+#: src/dialogs/symlink.tsx:41 src/common.ts:115
 msgid "File exists"
 msgstr "File exists"
-
-#: src/menu.tsx:51 src/dialogs/copyPasteOwnership.tsx:56
-msgid "Pasting failed"
-msgstr ""
-
-#: src/menu.tsx:53
-msgid "\"$0\" exists, not overwriting with paste."
-msgstr "\"$0\" exists, not overwriting with paste."
-
-#: src/menu.tsx:100 src/dialogs/copyPasteOwnership.tsx:168
-msgid "Paste"
-msgstr ""
-
-#: src/menu.tsx:107 src/dialogs/mkdir.tsx:81
-msgid "Create directory"
-msgstr "Create directory"
-
-#: src/menu.tsx:112 src/dialogs/create-file.tsx:152
-msgid "Create file"
-msgstr "Create file"
-
-#: src/menu.tsx:118 src/menu.tsx:158 src/menu.tsx:225
-msgid "Edit permissions"
-msgstr "Edit permissions"
-
-#: src/menu.tsx:127 src/menu.tsx:188
-msgid "Open in terminal"
-msgstr ""
-
-#: src/menu.tsx:144
-msgid "Open text file"
-msgstr ""
-
-#: src/menu.tsx:152 src/menu.tsx:206
-msgid "Copy"
-msgstr "Copy"
-
-#: src/menu.tsx:163 src/dialogs/rename.tsx:78
-msgid "Rename"
-msgstr ""
-
-#: src/menu.tsx:169 src/menu.tsx:211 src/dialogs/delete.tsx:95
-msgid "Delete"
-msgstr "Delete"
-
-#: src/menu.tsx:179
-msgid "Download"
-msgstr "Download"
-
-#: src/menu.tsx:198 src/dialogs/symlink.tsx:228
-msgid "Create link"
-msgstr "Create link"
-
-#: src/files-folder-view.tsx:156
-msgid "Drop files to upload"
-msgstr "Drop files to upload"
-
-#: src/files-folder-view.tsx:164
-msgid "Cannot drop files, another upload is already in progress"
-msgstr "Cannot drop files, another upload is already in progress"
-
-#: src/files-breadcrumbs.tsx:46
-msgid "Home"
-msgstr "Home"
-
-#: src/files-breadcrumbs.tsx:94
-msgid "Unable to create bookmark directory"
-msgstr "Unable to create bookmark directory"
-
-#: src/files-breadcrumbs.tsx:117
-msgid "Unable to save bookmark file"
-msgstr "Unable to save bookmark file"
-
-#: src/files-breadcrumbs.tsx:139
-msgid "Remove from bookmarks"
-msgstr "Remove from bookmarks"
-
-#: src/files-breadcrumbs.tsx:141
-msgid "Add to bookmarks"
-msgstr "Add to bookmarks"
-
-#: src/files-breadcrumbs.tsx:154
-msgid "Bookmarks"
-msgstr "Bookmarks"
-
-#: src/files-breadcrumbs.tsx:161
-msgid "Bookmarked"
-msgstr "Bookmarked"
-
-#: src/files-breadcrumbs.tsx:161
-msgid "Not bookmarked"
-msgstr "Not bookmarked"
-
-#: src/files-breadcrumbs.tsx:236
-msgid "Filesystem"
-msgstr "Filesystem"
-
-#: src/files-breadcrumbs.tsx:303 src/dialogs/keyboardShortcutsHelp.tsx:87
-msgid "Edit path"
-msgstr "Edit path"
-
-#: src/dialogs/delete.tsx:34
-msgid "Force delete $0 items"
-msgstr ""
-
-#: src/dialogs/delete.tsx:34
-msgid "Delete $0 items?"
-msgstr "Delete $0 items?"
-
-#: src/dialogs/delete.tsx:40
-msgid "Force delete file $0?"
-msgstr ""
-
-#: src/dialogs/delete.tsx:40
-msgid "Delete file $0?"
-msgstr "Delete file $0?"
-
-#: src/dialogs/delete.tsx:44
-msgid "Force delete link $0?"
-msgstr ""
-
-#: src/dialogs/delete.tsx:44
-msgid "Delete link $0?"
-msgstr "Delete link $0?"
-
-#: src/dialogs/delete.tsx:48
-msgid "Force delete directory $0?"
-msgstr ""
-
-#: src/dialogs/delete.tsx:48
-msgid "Delete directory $0?"
-msgstr "Delete directory $0?"
-
-#: src/dialogs/delete.tsx:51
-msgid "Force delete $0"
-msgstr ""
-
-#: src/dialogs/delete.tsx:51
-msgid "Delete $0?"
-msgstr "Delete $0?"
-
-#: src/dialogs/permissions.tsx:235
-msgid "No access"
-msgstr ""
-
-#: src/dialogs/permissions.tsx:279
-msgid "Missing type"
-msgstr ""
-
-#: src/dialogs/permissions.tsx:285
-msgid "Collapse"
-msgstr "Collapse"
-
-#: src/dialogs/permissions.tsx:286
-msgid "Show all files"
-msgstr ""
-
-#: src/dialogs/permissions.tsx:304
-msgid "$0 permissions"
-msgstr "$0 permissions"
-
-#: src/dialogs/permissions.tsx:305
-msgid "Permissions for $0 files"
-msgstr ""
-
-#: src/dialogs/permissions.tsx:318
-msgid "Ownership"
-msgstr ""
-
-#: src/dialogs/permissions.tsx:351
-msgid "Access"
-msgstr "Access"
-
-#: src/dialogs/permissions.tsx:353
-msgid "Owner access"
-msgstr ""
-
-#: src/dialogs/permissions.tsx:365
-msgid "Group access"
-msgstr ""
-
-#: src/dialogs/permissions.tsx:377
-msgid "Others access"
-msgstr ""
-
-#: src/dialogs/permissions.tsx:390
-msgid "Security context"
-msgstr ""
-
-#: src/dialogs/permissions.tsx:403
-msgid "Set executable as program"
-msgstr ""
-
-#: src/dialogs/permissions.tsx:415
-msgid "Change"
-msgstr "Change"
-
-#: src/dialogs/permissions.tsx:422
-msgid "Change permissions for enclosed files"
-msgstr "Change permissions for enclosed files"
 
 #: src/dialogs/symlink.tsx:53
 msgid "link to $0"
@@ -598,6 +193,171 @@ msgstr "Absolute"
 msgid "Relative"
 msgstr ""
 
+#: src/dialogs/symlink.tsx:228 src/menu.tsx:198
+msgid "Create link"
+msgstr "Create link"
+
+#: src/dialogs/copyPasteOwnership.tsx:56 src/menu.tsx:51
+msgid "Pasting failed"
+msgstr ""
+
+#: src/dialogs/copyPasteOwnership.tsx:110
+msgid "(original owner)"
+msgstr "(original owner)"
+
+#: src/dialogs/copyPasteOwnership.tsx:119
+msgid "keep original owners"
+msgstr ""
+
+#: src/dialogs/copyPasteOwnership.tsx:168 src/menu.tsx:100
+msgid "Paste"
+msgstr ""
+
+#: src/dialogs/copyPasteOwnership.tsx:182
+msgid "Paste as owner"
+msgstr ""
+
+#: src/dialogs/copyPasteOwnership.tsx:187
+msgid ""
+"Files being pasted have a different owner. By default, ownership will be "
+"changed to match the destination directory."
+msgstr ""
+
+#: src/dialogs/copyPasteOwnership.tsx:190
+msgid "New owner"
+msgstr ""
+
+#: src/dialogs/permissions.tsx:225 src/common.ts:55
+msgid "Read and write"
+msgstr ""
+
+#: src/dialogs/permissions.tsx:230 src/dialogs/editor.tsx:189 src/common.ts:53
+msgid "Read-only"
+msgstr ""
+
+#: src/dialogs/permissions.tsx:235
+msgid "No access"
+msgstr ""
+
+#: src/dialogs/permissions.tsx:245 src/common.ts:51
+msgid "Write-only"
+msgstr ""
+
+#: src/dialogs/permissions.tsx:279
+msgid "Missing type"
+msgstr ""
+
+#: src/dialogs/permissions.tsx:285
+msgid "Collapse"
+msgstr "Collapse"
+
+#: src/dialogs/permissions.tsx:286
+msgid "Show all files"
+msgstr ""
+
+#: src/dialogs/permissions.tsx:304
+msgid "$0 permissions"
+msgstr "$0 permissions"
+
+#: src/dialogs/permissions.tsx:305
+msgid "Permissions for $0 files"
+msgstr ""
+
+#: src/dialogs/permissions.tsx:318
+msgid "Ownership"
+msgstr ""
+
+#: src/dialogs/permissions.tsx:319 src/dialogs/create-file.tsx:185
+#: src/header.tsx:86 src/files-card-body.tsx:588 src/files-card-body.tsx:635
+#: src/files-card-body.tsx:711 src/files-footer-detail.tsx:80
+msgid "Owner"
+msgstr "Owner"
+
+#: src/dialogs/permissions.tsx:334 src/files-card-body.tsx:635
+#: src/files-footer-detail.tsx:80 src/files-footer-detail.tsx:152
+msgid "Group"
+msgstr ""
+
+#: src/dialogs/permissions.tsx:351
+msgid "Access"
+msgstr "Access"
+
+#: src/dialogs/permissions.tsx:353
+msgid "Owner access"
+msgstr ""
+
+#: src/dialogs/permissions.tsx:365
+msgid "Group access"
+msgstr ""
+
+#: src/dialogs/permissions.tsx:377
+msgid "Others access"
+msgstr ""
+
+#: src/dialogs/permissions.tsx:390
+msgid "Security context"
+msgstr ""
+
+#: src/dialogs/permissions.tsx:403
+msgid "Set executable as program"
+msgstr ""
+
+#: src/dialogs/permissions.tsx:415
+msgid "Change"
+msgstr "Change"
+
+#: src/dialogs/permissions.tsx:422
+msgid "Change permissions for enclosed files"
+msgstr "Change permissions for enclosed files"
+
+#: src/dialogs/delete.tsx:34
+msgid "Force delete $0 items"
+msgstr ""
+
+#: src/dialogs/delete.tsx:34
+msgid "Delete $0 items?"
+msgstr "Delete $0 items?"
+
+#: src/dialogs/delete.tsx:40
+msgid "Force delete file $0?"
+msgstr ""
+
+#: src/dialogs/delete.tsx:40
+msgid "Delete file $0?"
+msgstr "Delete file $0?"
+
+#: src/dialogs/delete.tsx:44
+msgid "Force delete link $0?"
+msgstr ""
+
+#: src/dialogs/delete.tsx:44
+msgid "Delete link $0?"
+msgstr "Delete link $0?"
+
+#: src/dialogs/delete.tsx:48
+msgid "Force delete directory $0?"
+msgstr ""
+
+#: src/dialogs/delete.tsx:48
+msgid "Delete directory $0?"
+msgstr "Delete directory $0?"
+
+#: src/dialogs/delete.tsx:51
+msgid "Force delete $0"
+msgstr ""
+
+#: src/dialogs/delete.tsx:51
+msgid "Delete $0?"
+msgstr "Delete $0?"
+
+#: src/dialogs/delete.tsx:95 src/menu.tsx:169 src/menu.tsx:211
+msgid "Delete"
+msgstr "Delete"
+
+#: src/dialogs/rename.tsx:78 src/menu.tsx:163
+msgid "Rename"
+msgstr ""
+
 #: src/dialogs/rename.tsx:85 src/dialogs/editor.tsx:250
 #: src/dialogs/editor.tsx:307
 msgid "Overwrite"
@@ -615,50 +375,24 @@ msgstr ""
 msgid "Rename $0?"
 msgstr ""
 
-#: src/dialogs/mkdir.tsx:31
-msgid "Directory name cannot be empty"
-msgstr "Directory name cannot be empty"
+#: src/dialogs/create-file.tsx:152 src/menu.tsx:112
+msgid "Create file"
+msgstr "Create file"
 
-#: src/dialogs/mkdir.tsx:33
-msgid "Directory name too long"
-msgstr "Directory name too long"
+#: src/dialogs/create-file.tsx:164
+msgid "File name"
+msgstr "File name"
 
-#: src/dialogs/mkdir.tsx:35
-msgid "Directory name cannot include a /"
-msgstr "Directory name cannot include a /"
-
-#: src/dialogs/mkdir.tsx:97
-msgid "Directory name"
-msgstr "Directory name"
-
-#: src/dialogs/mkdir.tsx:111
-msgid "Directory owner"
-msgstr "Directory owner"
-
-#: src/dialogs/mkdir.tsx:136 src/dialogs/create-file.tsx:208
+#: src/dialogs/create-file.tsx:208 src/dialogs/mkdir.tsx:136
 msgid "Create"
 msgstr "Create"
 
-#: src/dialogs/copyPasteOwnership.tsx:110
-msgid "(original owner)"
-msgstr "(original owner)"
+#: src/dialogs/create-file.tsx:228
+msgid "Cannot create file in current directory"
+msgstr "Cannot create file in current directory"
 
-#: src/dialogs/copyPasteOwnership.tsx:119
-msgid "keep original owners"
-msgstr ""
-
-#: src/dialogs/copyPasteOwnership.tsx:182
-msgid "Paste as owner"
-msgstr ""
-
-#: src/dialogs/copyPasteOwnership.tsx:187
-msgid ""
-"Files being pasted have a different owner. By default, ownership will be "
-"changed to match the destination directory."
-msgstr ""
-
-#: src/dialogs/copyPasteOwnership.tsx:190
-msgid "New owner"
+#: src/dialogs/create-file.tsx:230
+msgid "Permission denied"
 msgstr ""
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:33 src/dialogs/editor.tsx:270
@@ -681,6 +415,10 @@ msgstr ""
 #: src/dialogs/keyboardShortcutsHelp.tsx:79
 msgid "Activate selected item, enter directory"
 msgstr "Activate selected item, enter directory"
+
+#: src/dialogs/keyboardShortcutsHelp.tsx:87 src/files-breadcrumbs.tsx:303
+msgid "Edit path"
+msgstr "Edit path"
 
 #: src/dialogs/keyboardShortcutsHelp.tsx:95
 msgid "Rename selected file or directory"
@@ -725,6 +463,30 @@ msgstr "Editing"
 #: src/dialogs/keyboardShortcutsHelp.tsx:172
 msgid "Editor"
 msgstr "Editor"
+
+#: src/dialogs/mkdir.tsx:31
+msgid "Directory name cannot be empty"
+msgstr "Directory name cannot be empty"
+
+#: src/dialogs/mkdir.tsx:33
+msgid "Directory name too long"
+msgstr "Directory name too long"
+
+#: src/dialogs/mkdir.tsx:35
+msgid "Directory name cannot include a /"
+msgstr "Directory name cannot include a /"
+
+#: src/dialogs/mkdir.tsx:81 src/menu.tsx:107
+msgid "Create directory"
+msgstr "Create directory"
+
+#: src/dialogs/mkdir.tsx:97
+msgid "Directory name"
+msgstr "Directory name"
+
+#: src/dialogs/mkdir.tsx:111
+msgid "Directory owner"
+msgstr "Directory owner"
 
 #: src/dialogs/editor.tsx:48 src/dialogs/editor.tsx:221
 msgid "The file has been removed on disk"
@@ -779,16 +541,254 @@ msgstr ""
 msgid "Discard"
 msgstr ""
 
-#: src/dialogs/create-file.tsx:164
-msgid "File name"
-msgstr "File name"
+#: src/header.tsx:53 src/files-card-body.tsx:578
+msgid "Name"
+msgstr "Name"
 
-#: src/dialogs/create-file.tsx:228
-msgid "Cannot create file in current directory"
-msgstr "Cannot create file in current directory"
+#: src/header.tsx:56
+msgid "A-Z"
+msgstr "A-Z"
 
-#: src/dialogs/create-file.tsx:230
-msgid "Permission denied"
+#: src/header.tsx:60
+msgid "Z-A"
+msgstr "Z-A"
+
+#: src/header.tsx:64 src/files-card-body.tsx:579 src/files-card-body.tsx:696
+msgid "Size"
+msgstr "Size"
+
+#: src/header.tsx:67
+msgid "Largest size"
+msgstr "Largest size"
+
+#: src/header.tsx:71
+msgid "Smallest size"
+msgstr "Smallest size"
+
+#: src/header.tsx:75 src/files-card-body.tsx:583 src/files-card-body.tsx:703
+msgid "Modified"
+msgstr "Modified"
+
+#: src/header.tsx:78
+msgid "First modified"
+msgstr "First modified"
+
+#: src/header.tsx:82
+msgid "Last modified"
+msgstr "Last modified"
+
+#: src/header.tsx:89
+msgid "Owner ascending"
+msgstr "Owner ascending"
+
+#: src/header.tsx:93
+msgid "Owner descending"
+msgstr ""
+
+#: src/header.tsx:97 src/files-card-body.tsx:593 src/files-card-body.tsx:718
+msgid "Permissions"
+msgstr ""
+
+#: src/header.tsx:100
+msgid "Most permissive"
+msgstr ""
+
+#: src/header.tsx:104
+msgid "Least permissive"
+msgstr ""
+
+#: src/header.tsx:152
+msgid "Show keyboard shortcuts"
+msgstr ""
+
+#: src/header.tsx:177
+msgid "Filter directory"
+msgstr ""
+
+#: src/header.tsx:240
+msgid "Display as a list"
+msgstr "Display as a list"
+
+#: src/header.tsx:241
+msgid "Display as a grid"
+msgstr "Display as a grid"
+
+#: src/header.tsx:258
+msgid "Sort"
+msgstr ""
+
+#: src/header.tsx:271
+msgid "Hide hidden items"
+msgstr ""
+
+#: src/header.tsx:271 src/files-card-body.tsx:566
+msgid "Show hidden items"
+msgstr ""
+
+#: src/menu.tsx:53
+msgid "\"$0\" exists, not overwriting with paste."
+msgstr "\"$0\" exists, not overwriting with paste."
+
+#: src/menu.tsx:118 src/menu.tsx:158 src/menu.tsx:225
+msgid "Edit permissions"
+msgstr "Edit permissions"
+
+#: src/menu.tsx:127 src/menu.tsx:188
+msgid "Open in terminal"
+msgstr ""
+
+#: src/menu.tsx:144
+msgid "Open text file"
+msgstr ""
+
+#: src/menu.tsx:152 src/menu.tsx:206
+msgid "Copy"
+msgstr "Copy"
+
+#: src/menu.tsx:179
+msgid "Download"
+msgstr "Download"
+
+#: src/common.ts:49
+msgid "None"
+msgstr ""
+
+#: src/common.ts:50
+msgid "Execute-only"
+msgstr "Execute-only"
+
+#: src/common.ts:52
+msgid "Write and execute"
+msgstr ""
+
+#: src/common.ts:54
+msgid "Read and execute"
+msgstr ""
+
+#: src/common.ts:56
+msgid "Read, write, and execute"
+msgstr ""
+
+#: src/common.ts:60
+msgid "Block device"
+msgstr "Block device"
+
+#: src/common.ts:61
+msgid "Character device"
+msgstr "Character device"
+
+#: src/common.ts:62
+msgid "Directory"
+msgstr "Directory"
+
+#: src/common.ts:63
+msgid "Named pipe"
+msgstr ""
+
+#: src/common.ts:64
+msgid "Symbolic link"
+msgstr ""
+
+#: src/common.ts:65
+msgid "Regular file"
+msgstr ""
+
+#: src/common.ts:66
+msgid "Socket"
+msgstr ""
+
+#: src/common.ts:106
+msgid "Name too long"
+msgstr ""
+
+#: src/common.ts:108
+msgid "Name cannot include a /"
+msgstr ""
+
+#: src/common.ts:110
+msgid "Filename is the same as original name"
+msgstr ""
+
+#: src/files-breadcrumbs.tsx:46
+msgid "Home"
+msgstr "Home"
+
+#: src/files-breadcrumbs.tsx:94
+msgid "Unable to create bookmark directory"
+msgstr "Unable to create bookmark directory"
+
+#: src/files-breadcrumbs.tsx:117
+msgid "Unable to save bookmark file"
+msgstr "Unable to save bookmark file"
+
+#: src/files-breadcrumbs.tsx:139
+msgid "Remove from bookmarks"
+msgstr "Remove from bookmarks"
+
+#: src/files-breadcrumbs.tsx:141
+msgid "Add to bookmarks"
+msgstr "Add to bookmarks"
+
+#: src/files-breadcrumbs.tsx:154
+msgid "Bookmarks"
+msgstr "Bookmarks"
+
+#: src/files-breadcrumbs.tsx:161
+msgid "Bookmarked"
+msgstr "Bookmarked"
+
+#: src/files-breadcrumbs.tsx:161
+msgid "Not bookmarked"
+msgstr "Not bookmarked"
+
+#: src/files-breadcrumbs.tsx:236
+msgid "Filesystem"
+msgstr "Filesystem"
+
+#: src/files-card-body.tsx:550
+msgid "No matching results"
+msgstr ""
+
+#: src/files-card-body.tsx:551
+msgid "Clear filter"
+msgstr "Clear filter"
+
+#: src/files-card-body.tsx:558
+msgid "Directory is empty"
+msgstr "Directory is empty"
+
+#: src/files-card-body.tsx:563
+msgid "$0 item is hidden"
+msgid_plural "$0 items are hidden"
+msgstr[0] "$0 item is hidden"
+msgstr[1] "$0 items are hidden"
+
+#: src/files-card-body.tsx:622
+msgid "Folder"
+msgstr ""
+
+#: src/files-card-body.tsx:624
+msgid "File"
+msgstr "File"
+
+#: src/files-card-body.tsx:635 src/files-footer-detail.tsx:80
+msgid "Others"
+msgstr ""
+
+#: src/files-footer-detail.tsx:36
+msgid "$0 files selected"
+msgstr "$0 files selected"
+
+#: src/files-footer-detail.tsx:64
+msgid "Directory contains $0 directories, $1 files"
+msgstr "Directory contains $0 directories, $1 files"
+
+#: src/files-footer-detail.tsx:65
+msgid "Directory contains $0 directories, $1 files, $2 hidden"
+msgstr "Directory contains $0 directories, $1 files, $2 hidden"
+
+#: src/files-footer-detail.tsx:144
+msgid "User"
 msgstr ""
 
 #: src/manifest.json:0
